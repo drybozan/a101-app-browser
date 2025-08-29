@@ -1,0 +1,20 @@
+{
+    "id": "com.a101.browser",
+    "version": "1.0.0",
+    "vendor": "A101 Browser",
+    "type": "web",
+    "main": "index.html",
+    "title": "A101 Mağaza",
+    "icon": "icon.png",     
+    "tileSize": "normal",
+    "transparent": false,
+    "handlesRelaunch": false,
+    "requestedWindowOrientation": "landscape",
+    "displayAffinity": 0,
+    "supportGIP": false,
+    "checkUpdateOnLaunch": true,
+    "noSplashOnLaunch": false,
+    "privileged": false,
+    "trustLevel": "default",
+    "containerJS": "js/container.js"
+}
